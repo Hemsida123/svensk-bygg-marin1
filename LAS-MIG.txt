@@ -1,0 +1,35 @@
+SVENSK BYGG & MARIN – UPPDATERAD 3 DECEMBER 2026
+
+Ladda upp hela innehållet i denna mapp till GitHub, inte bara index.html.
+Behåll assets och de befintliga undermapparna. Ingen installation behövs.
+Välj GitHub Pages från publiceringsgrenen och rotmappen. .nojekyll ska följa med.
+
+NYTT
+Havsblått och sandfärgade ytor, tydligare tjänster och kontaktknappar.
+Omdömessida med ett äkta kundcitat från Svensk Bygg & Marins Reco-profil.
+Betyg 5,0/5 baseras på 1 omdöme; kundrelationen är inte kontrollerad av Reco.
+Adams Boat Care har en extern länk i menyn. Inga omdömen från Adams används.
+Formulär på startsidan och kontaktsidan med en valfri bild/ritning, högst 8 MB.
+
+KONTAKTFORMULÄRET – AKTIVERING KRÄVS
+Formuläret använder FormSubmit eftersom GitHub Pages saknar egen e-postserver.
+Mottagare: stellan@svenskbyggomarin.se. Inga konton eller nycklar läggs i koden.
+Efter uppladdning: skicka en tydligt märkt testförfrågan. Stellan behöver bekräfta
+FormSubmits aktiveringsmejl. Kontrollera även skräpposten. Skicka därefter ett
+nytt test och kontrollera att både meddelande och bilaga verkligen når Stellan.
+Publicera inte som färdig kontaktkanal innan detta leveranstest har gått igenom.
+Robotkontroll är på. Tackadressen anpassas automatiskt till GitHub-adressen.
+I lokal förhandsvisning skickas ingenting. Telefon och mejlknappar fungerar separat.
+Integritetssidan beskriver formulärtjänsten. Det finns inga analysskript.
+
+SEO OCH ADRESSER
+Canonical och sitemap pekar på https://www.svenskbyggomarin.se/ för den slutliga sidan.
+GitHub-adressen är en förhandsvisning. Behåll den befintliga domänen vid lansering.
+Äldre länkar har sina befintliga HTML-vidarekopplingar. GitHub kan inte ge egna
+301-svar. redirect-map.csv är underlag för webbhotell/vidarekoppling vid domänbyte.
+
+KONTROLLER
+15 sidor i 320, 390, 768 och 1440 px: ingen horisontell överströmning.
+759 lokala bild-, sid- och kodlänkar utan saknade filer. Mobilmeny, Escape,
+filtypsvalidering och lokal förhandsvisning av formulär testade.
+Ingen riktig förfrågan har skickats och ingen livepublicering har gjorts.
